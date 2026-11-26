@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "During the fire drill, everyone rescued exactly one thing: the spreadsheet they'd been pretending to finish since Tuesday.";
+  "During the fire drill, everyone rescued one thing: the spreadsheet they'd been 'almost done' with since Tuesday.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
